@@ -4,7 +4,7 @@ import {
   CircleAlert, Clock, Cpu, Database, FileText, Film, Filter, Globe, GraduationCap,
   HardDrive, Home, Infinity as InfinityIcon, Info, ListChecks, Network, PartyPopper,
   RefreshCcw, Search, SearchCheck, Shapes, ShieldAlert, Sparkles, Target,
-  Timer, Trophy, Video, X, Zap, LucideProps
+  Timer, Trophy, Video, Workflow, X, Zap, LucideProps
 } from "lucide-react";
 import { IconName } from "@/types";
 
@@ -14,7 +14,7 @@ const iconMap = {
   CircleAlert, Clock, Cpu, Database, FileText, Film, Filter, Globe, GraduationCap,
   HardDrive, Home, Infinity: InfinityIcon, Info, ListChecks, Network, PartyPopper,
   RefreshCcw, Search, SearchCheck, Shapes, ShieldAlert, Sparkles, Target,
-  Timer, Trophy, Video, X, Zap
+  Timer, Trophy, Video, Workflow, X, Zap
 };
 
 interface LucideIconProps extends LucideProps {

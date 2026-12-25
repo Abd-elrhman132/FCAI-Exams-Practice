@@ -2,11 +2,13 @@ import { describe, expect, it } from "vitest";
 import { subjectSummaries } from ".";
 import { introToMultimedia } from "./introToMultimedia";
 import { fileManagement } from "./fileManagement";
+import { softwareEngineering } from "./softwareEngineering";
 import { getSubjectChapterCount, getSubjectQuestions } from "@/lib/subjectUtils";
 
 const fullSubjects = [
   introToMultimedia,
   fileManagement,
+  softwareEngineering,
 ];
 
 describe("subject summaries", () => {

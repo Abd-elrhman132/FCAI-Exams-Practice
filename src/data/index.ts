@@ -86,6 +86,54 @@ export const subjectSummaries: SubjectSummary[] = [
       },
     ],
   },
+  {
+    id: "CS391",
+    name: "Software Engineering",
+    icon: "Workflow",
+    description:
+      "Software process, requirements and specification, design, testing, maintenance, activity diagrams, and use cases.",
+    color: "#3B82F6",
+    professor: "Dr. Mohamed Salah",
+    chapterCount: 5,
+    questionCount: 110,
+    chapters: [
+      {
+        id: "cs391-chapter-1",
+        name: "Chapter 1: Introduction to Software Engineering",
+        questionCount: 20,
+        description:
+          "Software definition, need for software engineering, engineer skills, computer science vs. system engineering, and job market.",
+      },
+      {
+        id: "cs391-chapter-2",
+        name: "Chapter 2: Software Process Basics",
+        questionCount: 20,
+        description:
+          "Software crisis, errors vs. faults vs. failures, real-world incidents, process, methods, and tools.",
+      },
+      {
+        id: "cs391-chapter-3",
+        name: "Chapter 3: Requirements and Specification",
+        questionCount: 20,
+        description:
+          "Requirements elicitation, functionality and quality attributes, rapid prototyping, and specification documents.",
+      },
+      {
+        id: "cs391-chapter-4",
+        name: "Chapter 4: Design to Retirement",
+        questionCount: 20,
+        description:
+          "High-level and detailed design, implementation, integration, testing types, maintenance types, and retirement.",
+      },
+      {
+        id: "cs391-chapter-5",
+        name: "Chapter 5: Activity Diagrams and Use Cases",
+        questionCount: 30,
+        description:
+          "Business processes and rules, activity diagrams, forks, decisions, swimlanes, use cases, and applied problems.",
+      },
+    ],
+  },
 ];
 
 const subjectLoaders: Record<string, () => Promise<Subject>> = {
@@ -93,6 +141,8 @@ const subjectLoaders: Record<string, () => Promise<Subject>> = {
   mm304: () => import("./introToMultimedia").then((module) => module.introToMultimedia),
   IS231: () => import("./fileManagement").then((module) => module.fileManagement),
   is231: () => import("./fileManagement").then((module) => module.fileManagement),
+  CS391: () => import("./softwareEngineering").then((module) => module.softwareEngineering),
+  cs391: () => import("./softwareEngineering").then((module) => module.softwareEngineering),
 };
 
 export async function loadSubject(subjectId: string) {
