@@ -17,6 +17,7 @@ const chapters = [
           "Soft and engine",
         ],
         correctIndex: 0,
+        explanation: "The term simply joins two words: \"software\" (programs and their documentation) and \"engineering\" (applying scientific principles and methods to build products).",
       },
       {
         id: "cs391-ch1-q2",
@@ -28,6 +29,7 @@ const chapters = [
           "A network of devices",
         ],
         correctIndex: 1,
+        explanation: "Software is more than a single line or file of code: it is a collection of integrated programs that work together. The physical parts of a computer are hardware.",
       },
       {
         id: "cs391-ch1-q3",
@@ -39,6 +41,7 @@ const chapters = [
           "Monitors",
         ],
         correctIndex: 2,
+        explanation: "Software consists of computer programs plus the associated documentation, such as user manuals. Processors, cables and monitors are all hardware.",
       },
       {
         id: "cs391-ch1-q4",
@@ -50,6 +53,7 @@ const chapters = [
           "An effective and reliable software product",
         ],
         correctIndex: 3,
+        explanation: "Applying engineering principles to software development aims to produce an effective and reliable software product, not hardware, a language or a bigger team.",
       },
       {
         id: "cs391-ch1-q5",
@@ -61,6 +65,7 @@ const chapters = [
           "To stop user requirements from changing",
         ],
         correctIndex: 0,
+        explanation: "As software grows, it becomes hard to build and control without an engineering approach. Software engineering does not remove testing or stop requirements from changing; it helps manage both.",
       },
       {
         id: "cs391-ch1-q6",
@@ -72,6 +77,7 @@ const chapters = [
           "Discipline",
         ],
         correctIndex: 1,
+        explanation: "\"Dynamic nature\" refers to the client's environment changing continually, so the software must keep evolving with it.",
       },
       {
         id: "cs391-ch1-q7",
@@ -83,6 +89,7 @@ const chapters = [
           "Reliability",
         ],
         correctIndex: 2,
+        explanation: "Adaptability is about how easily software can be scaled or changed. Without a scientific and engineering basis, rebuilding it would be easier than scaling it.",
       },
       {
         id: "cs391-ch1-q8",
@@ -94,6 +101,7 @@ const chapters = [
           "Good communication skills",
         ],
         correctIndex: 3,
+        explanation: "Software is built by teams for clients, so good communication skills are essential. The other options describe bad habits.",
       },
       {
         id: "cs391-ch1-q9",
@@ -105,6 +113,7 @@ const chapters = [
           "Knowledge of one programming language only",
         ],
         correctIndex: 0,
+        explanation: "The \"domain\" is the area the project serves, such as banking or healthcare. Domain knowledge means understanding that area; it has nothing to do with website domain names.",
       },
       {
         id: "cs391-ch1-q10",
@@ -116,6 +125,7 @@ const chapters = [
           "By hiring fewer developers",
         ],
         correctIndex: 1,
+        explanation: "Software engineering uses divide and conquer: a big problem is split into smaller ones that can be solved independently.",
       },
       {
         id: "cs391-ch1-q11",
@@ -127,6 +137,7 @@ const chapters = [
           "Screen design",
         ],
         correctIndex: 2,
+        explanation: "Schedule issues are identified as the main reason for project conflicts, because missed or tight deadlines affect everyone on the team.",
       },
       {
         id: "cs391-ch1-q12",
@@ -138,6 +149,7 @@ const chapters = [
           "Execute for a particular period without failure",
         ],
         correctIndex: 3,
+        explanation: "Reliability is the probability of failure-free operation for a specified period. It is not about cost, delivery date or portability.",
       },
       {
         id: "cs391-ch1-q13",
@@ -149,6 +161,7 @@ const chapters = [
           "Finishing without planning",
         ],
         correctIndex: 0,
+        explanation: "Effectiveness is \"doing the right thing\", meaning getting the desired results. Do not confuse it with efficiency, which is \"doing things right\" with minimal resources.",
       },
       {
         id: "cs391-ch1-q14",
@@ -160,6 +173,7 @@ const chapters = [
           "Building chemical plants",
         ],
         correctIndex: 1,
+        explanation: "Computer science focuses on theory and fundamentals, while software engineering focuses on the practical side of developing and delivering useful software.",
       },
       {
         id: "cs391-ch1-q15",
@@ -171,6 +185,7 @@ const chapters = [
           "Selling software licenses",
         ],
         correctIndex: 2,
+        explanation: "Software engineering applies engineering processes to the design, creation and maintenance of software, whereas pure theory belongs to computer science.",
       },
       {
         id: "cs391-ch1-q16",
@@ -182,6 +197,7 @@ const chapters = [
           "System engineering",
         ],
         correctIndex: 3,
+        explanation: "System engineering covers all aspects of computer-based systems: hardware, software and process engineering. Software engineering is only one part of it.",
       },
       {
         id: "cs391-ch1-q17",
@@ -193,6 +209,7 @@ const chapters = [
           "System engineering is part of software engineering",
         ],
         correctIndex: 0,
+        explanation: "System engineering is the older discipline. Software engineering is part of system engineering, not the other way around.",
       },
       {
         id: "cs391-ch1-q18",
@@ -204,6 +221,7 @@ const chapters = [
           "Auditing bank accounts",
         ],
         correctIndex: 1,
+        explanation: "Analyzing user requirements is a core duty of a software engineer. The other options belong to chip manufacturers, electricians and auditors.",
       },
       {
         id: "cs391-ch1-q19",
@@ -215,6 +233,7 @@ const chapters = [
           "Embedded and application",
         ],
         correctIndex: 2,
+        explanation: "In the LinkedIn findings quoted in the lecture, front-end is the largest talent pool. Machine learning and data science is at the opposite end, as the smallest.",
       },
       {
         id: "cs391-ch1-q20",
@@ -226,6 +245,7 @@ const chapters = [
           "Machine learning and data science",
         ],
         correctIndex: 3,
+        explanation: "In the same findings, machine learning and data science has the fewest specialists but the highest demand, while front-end has the largest talent pool.",
       },
     ],
   },
@@ -245,6 +265,7 @@ const chapters = [
           "Microsoft",
         ],
         correctIndex: 0,
+        explanation: "The term was suggested at the NATO software engineering conferences of the late 1960s, which were held in response to the software crisis.",
       },
       {
         id: "cs391-ch2-q2",
@@ -256,6 +277,7 @@ const chapters = [
           "The high price of the internet",
         ],
         correctIndex: 1,
+        explanation: "The software crisis describes the difficulties of developing large, complex systems in the 1960s: projects were late, over budget and full of faults.",
       },
       {
         id: "cs391-ch2-q3",
@@ -267,6 +289,7 @@ const chapters = [
           "Retirement",
         ],
         correctIndex: 2,
+        explanation: "An error is the human mistake. It can introduce a fault (bug) into the software, and executing that fault can cause a failure: error -> fault -> failure.",
       },
       {
         id: "cs391-ch2-q4",
@@ -278,6 +301,7 @@ const chapters = [
           "Defect or bug",
         ],
         correctIndex: 3,
+        explanation: "A fault is the defect or bug inside the software. \"Mistake\" describes the human error that causes it, and a failure is the visible result of it.",
       },
       {
         id: "cs391-ch2-q5",
@@ -289,6 +313,7 @@ const chapters = [
           "Constraint",
         ],
         correctIndex: 0,
+        explanation: "A failure is observed when the software deviates from its expected service. The fault is the internal defect behind it, and the error is the human action that introduced it.",
       },
       {
         id: "cs391-ch2-q6",
@@ -300,6 +325,7 @@ const chapters = [
           "Coding",
         ],
         correctIndex: 1,
+        explanation: "The later a defect is found, the more it costs to fix. In maintenance the product is already delivered, so the code, tests and documents must all be updated and redelivered.",
       },
       {
         id: "cs391-ch2-q7",
@@ -311,6 +337,7 @@ const chapters = [
           "A user manual",
         ],
         correctIndex: 2,
+        explanation: "A software process is the way software is produced: the set of activities, methods and tools that lead from the requirements to the final product.",
       },
       {
         id: "cs391-ch2-q8",
@@ -322,6 +349,7 @@ const chapters = [
           "Automated or semi-automated support",
         ],
         correctIndex: 3,
+        explanation: "Tools provide automated or semi-automated support for the process and the methods. Methods, in contrast, provide the technical \"how to\".",
       },
       {
         id: "cs391-ch2-q9",
@@ -333,6 +361,7 @@ const chapters = [
           "1988 and 1989",
         ],
         correctIndex: 1,
+        explanation: "The two NATO conferences were held in 1968 and 1969, when the software crisis was being widely recognized.",
       },
       {
         id: "cs391-ch2-q10",
@@ -344,6 +373,7 @@ const chapters = [
           "Too few requirements changes",
         ],
         correctIndex: 2,
+        explanation: "Typical symptoms of the crisis were late delivery, costs over budget and software delivered with residual faults. Early delivery and low costs are the opposite.",
       },
       {
         id: "cs391-ch2-q11",
@@ -355,6 +385,7 @@ const chapters = [
           "A software error",
         ],
         correctIndex: 3,
+        explanation: "The Alaris infusion pump recall is a real-world example of a software error in a medical device, where a defect can put patients at risk.",
       },
       {
         id: "cs391-ch2-q12",
@@ -366,6 +397,7 @@ const chapters = [
           "A landing gear fault",
         ],
         correctIndex: 0,
+        explanation: "The Equifax incident was a data breach in which hackers stole consumer records. The delayed infusion relates to the Alaris Pump, and the image problem to the Facebook outage.",
       },
       {
         id: "cs391-ch2-q13",
@@ -377,6 +409,7 @@ const chapters = [
           "Send emails",
         ],
         correctIndex: 1,
+        explanation: "During the 2019 outage, users could not view or load images in the newsfeed. It shows that even very large systems suffer software failures.",
       },
       {
         id: "cs391-ch2-q14",
@@ -388,6 +421,7 @@ const chapters = [
           "Neither",
         ],
         correctIndex: 2,
+        explanation: "A software engineer needs technical skills to build the product and managerial skills to plan, coordinate and control the work.",
       },
       {
         id: "cs391-ch2-q15",
@@ -399,6 +433,7 @@ const chapters = [
           "Programs, data structures and documents",
         ],
         correctIndex: 3,
+        explanation: "A software configuration is made up of programs, data structures and documents together. Programs or documents alone are only part of it.",
       },
       {
         id: "cs391-ch2-q16",
@@ -410,6 +445,7 @@ const chapters = [
           "Avoid testing",
         ],
         correctIndex: 0,
+        explanation: "Data structures organize data so that programs can adequately manipulate information. They do not replace documentation, estimation or testing.",
       },
       {
         id: "cs391-ch2-q17",
@@ -421,6 +457,7 @@ const chapters = [
           "The staff salaries",
         ],
         correctIndex: 1,
+        explanation: "The three parts of software have different roles: programs provide the functions, data structures hold the information, and documents describe the operation and use of the programs.",
       },
       {
         id: "cs391-ch2-q18",
@@ -432,6 +469,7 @@ const chapters = [
           "Coding only",
         ],
         correctIndex: 2,
+        explanation: "A process is like a road map: a series of predictable steps that helps create a high-quality product on time. Random trials or skipping design do the opposite.",
       },
       {
         id: "cs391-ch2-q19",
@@ -443,6 +481,7 @@ const chapters = [
           "The technical \"how to\" for building software",
         ],
         correctIndex: 3,
+        explanation: "Methods provide the technical \"how to\" for tasks such as analysis, design, coding and testing. Automated support comes from tools.",
       },
       {
         id: "cs391-ch2-q20",
@@ -454,6 +493,7 @@ const chapters = [
           "Hardware",
         ],
         correctIndex: 0,
+        explanation: "The software process is the \"glue\" because it holds the methods and tools together and enables the orderly development of software.",
       },
     ],
   },
@@ -473,6 +513,7 @@ const chapters = [
           "Maintenance",
         ],
         correctIndex: 0,
+        explanation: "The process starts with requirements analysis, because the team must know what the client needs before it can specify, design or build anything.",
       },
       {
         id: "cs391-ch3-q2",
@@ -484,6 +525,7 @@ const chapters = [
           "Retirement",
         ],
         correctIndex: 1,
+        explanation: "The order is requirements -> specification -> design -> implementation -> integration -> maintenance -> retirement, so specification comes directly after requirements.",
       },
       {
         id: "cs391-ch3-q3",
@@ -495,6 +537,7 @@ const chapters = [
           "Integration and marketing",
         ],
         correctIndex: 2,
+        explanation: "Testing and documentation are not separate phases; they are carried out continuously throughout every phase of the process.",
       },
       {
         id: "cs391-ch3-q4",
@@ -506,6 +549,7 @@ const chapters = [
           "Requirements gathering and analysis",
         ],
         correctIndex: 3,
+        explanation: "Requirements gathering and analysis is the most important phase because everything else is built on it. A mistake here carries through to all later phases.",
       },
       {
         id: "cs391-ch3-q5",
@@ -517,6 +561,7 @@ const chapters = [
           "Maintenance",
         ],
         correctIndex: 0,
+        explanation: "Elicitation means drawing the requirements out of the client and users. Validation, in contrast, checks that the gathered requirements are correct.",
       },
       {
         id: "cs391-ch3-q6",
@@ -528,6 +573,7 @@ const chapters = [
           "Retired users only",
         ],
         correctIndex: 1,
+        explanation: "The team meets with the customer to find out what the product must do, since the customer is the main source of requirements.",
       },
       {
         id: "cs391-ch3-q7",
@@ -539,6 +585,7 @@ const chapters = [
           "Test cases",
         ],
         correctIndex: 2,
+        explanation: "Data requirements describe the information the system must store, such as customer names and addresses. Quality attributes describe how well the system performs.",
       },
       {
         id: "cs391-ch3-q8",
@@ -550,6 +597,7 @@ const chapters = [
           "Print invoice",
         ],
         correctIndex: 3,
+        explanation: "\"Print invoice\" is something the system does, so it is functionality. Security, availability and usability are quality attributes.",
       },
       {
         id: "cs391-ch3-q9",
@@ -561,6 +609,7 @@ const chapters = [
           "Customer address",
         ],
         correctIndex: 0,
+        explanation: "Performance describes how well the system works, so it is a quality attribute. \"Add customer\" and \"print invoice\" are functions, and \"customer address\" is data.",
       },
       {
         id: "cs391-ch3-q10",
@@ -572,6 +621,7 @@ const chapters = [
           "Desk checking",
         ],
         correctIndex: 1,
+        explanation: "A rapid prototype lets the client and users try out the key functionality early and confirm that the requirements match their real needs.",
       },
       {
         id: "cs391-ch3-q11",
@@ -583,6 +633,7 @@ const chapters = [
           "All inputs and outputs",
         ],
         correctIndex: 2,
+        explanation: "A rapid prototype is built quickly to show what the client will see, such as key functions, inputs and outputs. Hidden aspects like exception handling can be left out.",
       },
       {
         id: "cs391-ch3-q12",
@@ -594,6 +645,7 @@ const chapters = [
           "The client, selected users and the development team",
         ],
         correctIndex: 3,
+        explanation: "The document is checked from both sides: the client and selected users confirm it reflects their needs, and the development team confirms it is understood and workable.",
       },
       {
         id: "cs391-ch3-q13",
@@ -605,6 +657,7 @@ const chapters = [
           "The office equipment",
         ],
         correctIndex: 0,
+        explanation: "The specification document states exactly what the product must do, meaning its functionality. How it is done is left to design and implementation.",
       },
       {
         id: "cs391-ch3-q14",
@@ -616,6 +669,7 @@ const chapters = [
           "Hardware prices only",
         ],
         correctIndex: 1,
+        explanation: "Specifications list the inputs to the product and the required outputs, along with its functionality and constraints. Code comments belong to implementation.",
       },
       {
         id: "cs391-ch3-q15",
@@ -627,6 +681,7 @@ const chapters = [
           "Feasible",
         ],
         correctIndex: 2,
+        explanation: "Ambiguous means it can be understood in more than one way. Incomplete means something is missing, and contradictory means that parts conflict with each other.",
       },
       {
         id: "cs391-ch3-q16",
@@ -638,6 +693,7 @@ const chapters = [
           "Incomplete",
         ],
         correctIndex: 3,
+        explanation: "Incomplete means that necessary parts have been left out. Ambiguous means more than one interpretation, and contradictory means conflicting statements.",
       },
       {
         id: "cs391-ch3-q17",
@@ -649,6 +705,7 @@ const chapters = [
           "Cancelling the requirement",
         ],
         correctIndex: 0,
+        explanation: "The gear must be down for landing but should not be down during flight. Making it retractable satisfies both conflicting requirements.",
       },
       {
         id: "cs391-ch3-q18",
@@ -660,6 +717,7 @@ const chapters = [
           "Maintenance",
         ],
         correctIndex: 1,
+        explanation: "Once the specifications are complete, the team knows exactly what to build, so detailed planning and estimating of time and cost can begin.",
       },
       {
         id: "cs391-ch3-q19",
@@ -671,6 +729,7 @@ const chapters = [
           "Constraints",
         ],
         correctIndex: 2,
+        explanation: "Deliverables are what the client is going to get. Milestones are when the client gets them, and the budget is how much it will cost.",
       },
       {
         id: "cs391-ch3-q20",
@@ -682,6 +741,7 @@ const chapters = [
           "The SQA group",
         ],
         correctIndex: 3,
+        explanation: "The Software Quality Assurance (SQA) group must check the specifications carefully, looking for ambiguity, contradictions and missing parts before design starts.",
       },
     ],
   },
@@ -701,6 +761,7 @@ const chapters = [
           "Why?",
         ],
         correctIndex: 0,
+        explanation: "Specification answers \"what\" the product does, while design answers \"how\" it does it.",
       },
       {
         id: "cs391-ch4-q2",
@@ -712,6 +773,7 @@ const chapters = [
           "The test results only",
         ],
         correctIndex: 1,
+        explanation: "High-level (architectural) design shows the structure of the software system: its modules and how they relate. Detailed design then describes the inside of each module.",
       },
       {
         id: "cs391-ch4-q3",
@@ -723,6 +785,7 @@ const chapters = [
           "The delivery date",
         ],
         correctIndex: 2,
+        explanation: "A module's interface is how it communicates with other modules, so it includes the input and output data types.",
       },
       {
         id: "cs391-ch4-q4",
@@ -734,6 +797,7 @@ const chapters = [
           "Detailed design",
         ],
         correctIndex: 3,
+        explanation: "Detailed design describes each module precisely, including its algorithm, its data, and its pre-conditions and post-conditions.",
       },
       {
         id: "cs391-ch4-q5",
@@ -745,6 +809,7 @@ const chapters = [
           "Hardware prices",
         ],
         correctIndex: 0,
+        explanation: "Design defines the logic of modules and the interfaces between them, so the SQA group checks for logic faults and interface faults.",
       },
       {
         id: "cs391-ch4-q6",
@@ -756,6 +821,7 @@ const chapters = [
           "A contract",
         ],
         correctIndex: 1,
+        explanation: "In implementation, programmers translate the detailed design of each module into code.",
       },
       {
         id: "cs391-ch4-q7",
@@ -767,6 +833,7 @@ const chapters = [
           "Alpha testing",
         ],
         correctIndex: 2,
+        explanation: "Desk checking is the informal testing a programmer does on their own code. Acceptance and alpha testing happen much later and involve the client or users.",
       },
       {
         id: "cs391-ch4-q8",
@@ -778,6 +845,7 @@ const chapters = [
           "Integration",
         ],
         correctIndex: 3,
+        explanation: "Integration combines the modules. Doing it in parallel with implementation reveals interface faults early instead of leaving them all to the end.",
       },
       {
         id: "cs391-ch4-q9",
@@ -789,6 +857,7 @@ const chapters = [
           "Retirement plan",
         ],
         correctIndex: 0,
+        explanation: "Integration testing checks that modules work together correctly, so it targets the module interfaces rather than each module on its own.",
       },
       {
         id: "cs391-ch4-q10",
@@ -800,6 +869,7 @@ const chapters = [
           "Traceability",
         ],
         correctIndex: 1,
+        explanation: "Robustness is the ability to keep functioning properly when given invalid input. Correctness means satisfying the specification for valid input.",
       },
       {
         id: "cs391-ch4-q11",
@@ -811,6 +881,7 @@ const chapters = [
           "The hardware vendor",
         ],
         correctIndex: 2,
+        explanation: "In acceptance testing, the client tests the product to decide whether it meets the agreed specifications.",
       },
       {
         id: "cs391-ch4-q12",
@@ -822,6 +893,7 @@ const chapters = [
           "Beta version",
         ],
         correctIndex: 3,
+        explanation: "The alpha version is released first to selected users. After the faults they report are corrected, it becomes the beta version, which is close to the final product.",
       },
       {
         id: "cs391-ch4-q13",
@@ -833,6 +905,7 @@ const chapters = [
           "50%",
         ],
         correctIndex: 0,
+        explanation: "The lecture gives maintenance about 67% (roughly two-thirds) of the total cost, more than all the development phases combined.",
       },
       {
         id: "cs391-ch4-q14",
@@ -844,6 +917,7 @@ const chapters = [
           "Preventive maintenance",
         ],
         correctIndex: 1,
+        explanation: "Adaptive maintenance adjusts software to changes in its environment, such as a new operating system. The functionality itself does not need to change.",
       },
       {
         id: "cs391-ch4-q15",
@@ -855,6 +929,7 @@ const chapters = [
           "Preventive maintenance",
         ],
         correctIndex: 2,
+        explanation: "Perfective maintenance adds or improves functionality requested by users. Keywords: new feature or enhancement = perfective, new environment = adaptive, fix = corrective.",
       },
       {
         id: "cs391-ch4-q16",
@@ -866,6 +941,7 @@ const chapters = [
           "Corrective maintenance",
         ],
         correctIndex: 3,
+        explanation: "Corrective maintenance is the diagnosis and repair of errors found after the product has been delivered.",
       },
       {
         id: "cs391-ch4-q17",
@@ -877,6 +953,7 @@ const chapters = [
           "Corrective maintenance",
         ],
         correctIndex: 0,
+        explanation: "Preventive maintenance improves maintainability before problems occur. Corrective maintenance, in contrast, reacts to errors that have already appeared.",
       },
       {
         id: "cs391-ch4-q18",
@@ -888,6 +965,7 @@ const chapters = [
           "Prototyping",
         ],
         correctIndex: 1,
+        explanation: "Regression testing re-runs previous test cases after a change, to make sure that the change has not broken functionality that used to work.",
       },
       {
         id: "cs391-ch4-q19",
@@ -899,6 +977,7 @@ const chapters = [
           "No source code comments being allowed",
         ],
         correctIndex: 2,
+        explanation: "Documentation is often missing or not updated after changes, which forces maintainers to work out the behavior from the source code alone.",
       },
       {
         id: "cs391-ch4-q20",
@@ -910,6 +989,7 @@ const chapters = [
           "When rewriting is cheaper than modifying it",
         ],
         correctIndex: 3,
+        explanation: "Software is retired when it is no longer worth maintaining, for example when rewriting it is cheaper than modifying it. A single bug only calls for corrective maintenance.",
       },
     ],
   },
@@ -929,6 +1009,7 @@ const chapters = [
           "Only the hardware needed",
         ],
         correctIndex: 0,
+        explanation: "A business process describes what is done, by whom and in what order. The constraints on how a business operates are business rules.",
       },
       {
         id: "cs391-ch5-q2",
@@ -940,6 +1021,7 @@ const chapters = [
           "Driving a car",
         ],
         correctIndex: 1,
+        explanation: "A business rule constrains how something is done, here which car must be allocated. Renting and returning a car are business processes.",
       },
       {
         id: "cs391-ch5-q3",
@@ -951,6 +1033,7 @@ const chapters = [
           "Open Class Library",
         ],
         correctIndex: 2,
+        explanation: "OCL is the Object Constraint Language, which is used with UML to express constraints and rules precisely.",
       },
       {
         id: "cs391-ch5-q4",
@@ -962,6 +1045,7 @@ const chapters = [
           "Activity diagrams",
         ],
         correctIndex: 3,
+        explanation: "Activity diagrams show the flow of activities, which suits business processes. Class, component and deployment diagrams show the structure of a system.",
       },
       {
         id: "cs391-ch5-q5",
@@ -973,6 +1057,7 @@ const chapters = [
           "A use case actor",
         ],
         correctIndex: 0,
+        explanation: "A workflow is a sequence of activities that produces a result of observable value, meaning something useful to a person or to the business.",
       },
       {
         id: "cs391-ch5-q6",
@@ -984,6 +1069,7 @@ const chapters = [
           "Thick bars",
         ],
         correctIndex: 1,
+        explanation: "Activities are drawn as rounded boxes. Diamonds are decision or merge nodes, thick bars are forks or joins, and stick figures are actors in use case diagrams.",
       },
       {
         id: "cs391-ch5-q7",
@@ -995,6 +1081,7 @@ const chapters = [
           "A note",
         ],
         correctIndex: 2,
+        explanation: "A fork is a thick bar that splits one flow into concurrent activities. Conditions are shown with decision nodes, and a join ends the concurrency.",
       },
       {
         id: "cs391-ch5-q8",
@@ -1006,6 +1093,7 @@ const chapters = [
           "Merge node",
         ],
         correctIndex: 3,
+        explanation: "A merge node brings together alternative flows that were split by a decision. A join, in contrast, synchronizes concurrent flows that were split by a fork.",
       },
       {
         id: "cs391-ch5-q9",
@@ -1017,6 +1105,7 @@ const chapters = [
           "Quotation marks",
         ],
         correctIndex: 0,
+        explanation: "A guard is a condition written in square brackets on a flow leaving a decision node, for example [dirty] or [clean].",
       },
       {
         id: "cs391-ch5-q10",
@@ -1028,6 +1117,7 @@ const chapters = [
           "The database tables",
         ],
         correctIndex: 1,
+        explanation: "Swimlanes divide the diagram into lanes, one for each role, so it is clear who is responsible for each activity.",
       },
       {
         id: "cs391-ch5-q11",
@@ -1039,6 +1129,7 @@ const chapters = [
           "Returning a book",
         ],
         correctIndex: 2,
+        explanation: "\"Late returns incur a fine\" is a policy that constrains the business, so it is a rule. The other options are activities within a process.",
       },
       {
         id: "cs391-ch5-q12",
@@ -1050,6 +1141,7 @@ const chapters = [
           "Two weeks",
         ],
         correctIndex: 3,
+        explanation: "The library example uses a normal loan period of two weeks. This limit is itself an example of a business rule.",
       },
       {
         id: "cs391-ch5-q13",
@@ -1061,6 +1153,7 @@ const chapters = [
           "Diamonds",
         ],
         correctIndex: 0,
+        explanation: "Actors are drawn as stick figures and use cases as ovals. The rectangle is the system boundary, and diamonds belong to activity diagrams.",
       },
       {
         id: "cs391-ch5-q14",
@@ -1072,6 +1165,7 @@ const chapters = [
           "Thick bars",
         ],
         correctIndex: 1,
+        explanation: "Each use case is drawn as an oval containing its name. Stick figures are actors, and thick bars are forks or joins in activity diagrams.",
       },
       {
         id: "cs391-ch5-q15",
@@ -1083,6 +1177,7 @@ const chapters = [
           "A diamond",
         ],
         correctIndex: 2,
+        explanation: "A note is a comment, not part of the flow, so it is attached with a dashed line. Solid arrows show the flow between activities.",
       },
       {
         id: "cs391-ch5-q16",
@@ -1094,6 +1189,7 @@ const chapters = [
           "Pre-condition",
         ],
         correctIndex: 3,
+        explanation: "A pre-condition must be true before the use case starts. A post-condition is true after it ends.",
       },
       {
         id: "cs391-ch5-q17",
@@ -1105,6 +1201,7 @@ const chapters = [
           "The post-condition",
         ],
         correctIndex: 0,
+        explanation: "The initiator is the actor who starts the use case, for example the member who asks to borrow a book.",
       },
       {
         id: "cs391-ch5-q18",
@@ -1116,6 +1213,7 @@ const chapters = [
           "Only notes are inside",
         ],
         correctIndex: 1,
+        explanation: "The box represents the system. Use cases are functions of the system, so they go inside, while actors interact with it from outside.",
       },
       {
         id: "cs391-ch5-q19",
@@ -1127,6 +1225,7 @@ const chapters = [
           "The hardware layout",
         ],
         correctIndex: 2,
+        explanation: "A scenario is one specific sequence of interactions between the system and its actors. A use case can have several scenarios, both successful and unsuccessful.",
       },
       {
         id: "cs391-ch5-q20",
@@ -1138,6 +1237,7 @@ const chapters = [
           "Receptionist",
         ],
         correctIndex: 3,
+        explanation: "Checking in a guest is done by the receptionist. The guest is the one being checked in, while librarian and member belong to the library example.",
       },
       {
         id: "cs391-ch5-q21",
@@ -1149,6 +1249,7 @@ const chapters = [
           "Join",
         ],
         correctIndex: 0,
+        explanation: "The two activities can happen at the same time, so the flow is split with a fork. A decision node would mean that only one of them happens.",
       },
       {
         id: "cs391-ch5-q22",
@@ -1160,6 +1261,7 @@ const chapters = [
           "Decision node",
         ],
         correctIndex: 1,
+        explanation: "A join waits for all incoming concurrent flows to finish before continuing. A merge node does not wait; it passes on whichever alternative flow arrives.",
       },
       {
         id: "cs391-ch5-q23",
@@ -1171,6 +1273,7 @@ const chapters = [
           "A swimlane for the cup",
         ],
         correctIndex: 2,
+        explanation: "Washing depends on a condition, so use a decision node with the guards [dirty] and [clean]. A fork would run both paths every time.",
       },
       {
         id: "cs391-ch5-q24",
@@ -1182,6 +1285,7 @@ const chapters = [
           "Merge node",
         ],
         correctIndex: 3,
+        explanation: "\"Add milk\" and \"no milk\" are alternatives and only one is taken, so a merge node brings them back together. A join would wait for both paths, but only one ever arrives.",
       },
       {
         id: "cs391-ch5-q25",
@@ -1193,6 +1297,7 @@ const chapters = [
           "Merge nodes",
         ],
         correctIndex: 0,
+        explanation: "Swimlanes show who does what: put the member's steps in one lane and the librarian's steps in another.",
       },
       {
         id: "cs391-ch5-q26",
@@ -1204,6 +1309,7 @@ const chapters = [
           "Guards belong on forks",
         ],
         correctIndex: 1,
+        explanation: "Guards must cover every case. At exactly 18 neither guard is true, so the flow gets stuck. Using [age >= 18] and [age < 18] fixes it.",
       },
       {
         id: "cs391-ch5-q27",
@@ -1215,6 +1321,7 @@ const chapters = [
           "Both actors inside the use case oval",
         ],
         correctIndex: 2,
+        explanation: "A use case can be linked to more than one actor, so one \"make reservation\" use case is connected to both. Actors always stay outside the ovals.",
       },
       {
         id: "cs391-ch5-q28",
@@ -1226,6 +1333,7 @@ const chapters = [
           "Pre-condition",
         ],
         correctIndex: 3,
+        explanation: "Being below the loan limit must be true before borrowing can start, so it is a pre-condition.",
       },
       {
         id: "cs391-ch5-q29",
@@ -1237,6 +1345,7 @@ const chapters = [
           "System boundary",
         ],
         correctIndex: 0,
+        explanation: "The recorded loan is the state of the system after the use case ends successfully, so it is a post-condition.",
       },
       {
         id: "cs391-ch5-q30",
@@ -1248,6 +1357,7 @@ const chapters = [
           "A new actor",
         ],
         correctIndex: 1,
+        explanation: "The guest's goal, a reservation, is not achieved, so this is an unsuccessful scenario. The main success scenario would end with a reservation being made.",
       },
     ],
   },

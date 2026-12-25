@@ -15,6 +15,7 @@ describe("software engineering questions", () => {
       expect(question.correctIndex, question.id).toBeGreaterThanOrEqual(0);
       expect(question.correctIndex, question.id).toBeLessThan(4);
       expect(question.text.length, question.id).toBeGreaterThan(5);
+      expect(question.explanation?.trim(), question.id).toBeTruthy();
     }
   });
 
