@@ -119,12 +119,12 @@ const ExamConfig = ({ subject, onBegin, onBack }: ExamConfigProps) => {
               >
                 <LucideIcon name={subject.icon} size={32} strokeWidth={2} />
               </div>
-              <div>
+              <div className="min-w-0">
                 <div className="mb-2 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-muted-foreground">
                   <LucideIcon name="GraduationCap" size={13} style={{ color: subject.color }} />
                   Study setup
                 </div>
-                <h2 className="font-heading text-3xl font-black text-foreground sm:text-4xl">
+                <h2 className="font-heading text-2xl font-black text-foreground min-[375px]:text-3xl sm:text-4xl">
                   {subject.name}
                 </h2>
                 <p className="mt-1 max-w-2xl text-sm font-medium leading-relaxed text-muted-foreground">
@@ -158,7 +158,7 @@ const ExamConfig = ({ subject, onBegin, onBack }: ExamConfigProps) => {
           </div>
         </div>
 
-        <div className="grid gap-6 lg:grid-cols-[minmax(0,1.08fr)_minmax(360px,0.92fr)]">
+        <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1.08fr)_minmax(360px,0.92fr)]">
           <section className="rounded-[2rem] border border-white/10 bg-card/40 p-5 shadow-2xl backdrop-blur-xl sm:p-6 md:p-8">
             <div className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
               <div>
@@ -209,7 +209,7 @@ const ExamConfig = ({ subject, onBegin, onBack }: ExamConfigProps) => {
                       </div>
                     </div>
                   </div>
-                  <div className="text-right">
+                  <div className="flex-shrink-0 whitespace-nowrap text-right">
                     <div
                       className="text-xs font-black uppercase tracking-[0.18em]"
                       style={{ color: selectedChapterId === null ? subject.color : undefined }}
@@ -250,7 +250,7 @@ const ExamConfig = ({ subject, onBegin, onBack }: ExamConfigProps) => {
                           : undefined
                       }
                     >
-                      <div className="flex items-start justify-between gap-4">
+                      <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
                         <div className="flex min-w-0 items-start gap-4">
                           <div
                             className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-2xl text-sm font-black"
@@ -270,7 +270,7 @@ const ExamConfig = ({ subject, onBegin, onBack }: ExamConfigProps) => {
                             ) : null}
                           </div>
                         </div>
-                        <div className="flex-shrink-0 text-right">
+                        <div className="flex flex-shrink-0 items-center gap-3 pl-16 sm:block sm:pl-0 sm:text-right">
                           <div
                             className="text-xs font-black uppercase tracking-[0.18em]"
                             style={{ color: isSelected ? subject.color : undefined }}
@@ -279,7 +279,7 @@ const ExamConfig = ({ subject, onBegin, onBack }: ExamConfigProps) => {
                           </div>
                           {isSelected ? (
                             <div
-                              className="mt-1 text-[10px] font-black uppercase tracking-[0.18em]"
+                              className="text-[10px] font-black uppercase tracking-[0.18em] sm:mt-1"
                               style={{ color: subject.color }}
                             >
                               Selected
@@ -449,8 +449,8 @@ const ExamConfig = ({ subject, onBegin, onBack }: ExamConfigProps) => {
                 </div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-center justify-between gap-4">
-                    <span className="text-muted-foreground">Lecture scope</span>
-                    <span className="truncate text-right font-black text-foreground">{selectedScopeLabel}</span>
+                    <span className="flex-shrink-0 text-muted-foreground">Lecture scope</span>
+                    <span className="min-w-0 truncate text-right font-black text-foreground">{selectedScopeLabel}</span>
                   </div>
                   <div className="flex items-center justify-between gap-4">
                     <span className="text-muted-foreground">Questions</span>
